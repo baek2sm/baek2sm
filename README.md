@@ -4,10 +4,10 @@
 
 <table>
   <tr>
-    <td align="center">📊<br><b>Kaggle Expert</b><br><img src="assets/kaggle-badge.svg" alt="Kaggle 랭킹"></td>
-    <td align="center">🏆<br><b>국내 AI 경진대회 14회 입상</b><br><sub>1위 2회 · 2위 3회 · 3위 6회 등</sub></td>
-    <td align="center">📘<br><b>세종도서 선정 저서</b><br><sub>머신러닝&딥러닝 입문서 단독 집필</sub></td>
-    <td align="center">🎤<br><b>강의 · 발표</b><br><sub>대학 강사 등</sub></td>
+    <td align="center" valign="top" width="170">📊<br><b>Kaggle Expert</b><br><a name="kaggle-rank"><img src="assets/kaggle-badge.svg" alt="Kaggle Rank: Top 1%" height="20"></a></td>
+    <td align="center" valign="top" width="170">🏆<br><b>국내 AI 대회 14회 입상</b><br><sub>1위 2회 · 2위 3회 · 3위 6회 등</sub></td>
+    <td align="center" valign="top" width="170">📘<br><b>세종도서 선정 저서</b><br><sub>머신러닝&딥러닝 입문서 단독 집필</sub></td>
+    <td align="center" valign="top" width="170">🎤<br><b>강의 · 발표</b><br><sub>대학 특강 · 컨퍼런스 발표</sub></td>
   </tr>
 </table>
 
@@ -42,10 +42,11 @@
 
 ## 📘 저서
 
-<img src="https://img.shields.io/badge/2022_세종도서-학술부문_선정-2E7D32?style=flat-square" alt="2022 세종도서 학술부문 선정">
+<a name="sejong-book"><img src="https://img.shields.io/badge/2022_세종도서-학술부문_선정-2E7D32?style=flat-square" alt="2022 세종도서 학술부문 선정" height="20"></a>
 
 **이토록 쉬운 머신러닝&딥러닝 입문 with 사이킷런 + 파이토치**<br>
-루비페이퍼 · 2021.08 · 단독 저자
+루비페이퍼 · 2021.08 · 단독 저자<br>
+<sub>[📖 e-book](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000002975001) · [💻 예제 코드](https://github.com/baek2sm/ml)</sub>
 
 <br>
 
